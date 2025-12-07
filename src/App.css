@@ -1,0 +1,107 @@
+/* App.css - Styling for React To-Do App */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.todo-container {
+  width: 360px;
+  margin: 80px auto;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.todo-container h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #007bff;
+}
+
+.add-btn {
+  padding: 10px 16px;
+  background-color: #007bff;
+  color: #a3ae2a;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.add-btn:hover {
+  background-color: #005dc1a5;
+}
+
+.task-list {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #556919bb;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  transition: transform 0.2s;
+}
+
+.task-list li:hover {
+  transform: scale(1.02);
+}
+
+.btn-group button {
+  margin-left: 8px;
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+}
+.btn-group{
+  color: #e0a800;
+}
+
+.edit {
+  background-color: #ffc107;
+  color: #fff;
+}
+
+.edit:hover {
+  background-color: #e0a800;
+}
+
+.delete {
+  background-color: #e63946;
+  color: #fff;
+}
+
+.delete:hover {
+  background-color: #b32e3a;
+}
